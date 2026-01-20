@@ -1,0 +1,31 @@
+/**
+ * DESIGN SYSTEM - VARIÁVEIS DE ESTILO
+ * Altere as cores e fontes aqui para mudar o visual de todo o site instantaneamente.
+ */
+:root {
+    /* Cores Principais */
+    --bg: #ffffff;
+    /* Cor de fundo principal */
+    --bg-secondary: #f9fafb;
+    /* Cor de fundo para seções de destaque */
+    --text: #111111;
+    /* Cor do texto principal (quase preto) */
+    --text-muted: #666666;
+    /* Cor para textos secundários e descrições */
+
+    --primary: #2563eb;
+    /* Azul Principal (Identidade) */
+    --primary-hover: #1d4ed8;
+    /* Azul ao passar o mouse */
+    --success: #16a34a;
+    /* Verde para métricas de sucesso */
+
+    --border: #e5e7eb;
+    /* Cor das bordas e linhas */
+
+    /* Layout */
+    --max-width: 1100px;
+    /* Largura máxima do conteúdo no PC */
+    --radius: 12px;
+    /* Arredondamento dos cards e botões */
+}
